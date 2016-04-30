@@ -17,7 +17,7 @@ Args: `target_ply` the player to test
 
 Returns: true or false (true = player is banned | false = player is not banned)
 
-
+---------------------------------------------------------------------------------------------------------
 
 Code: `LMMESTOREUserSubscriptionTime(target_ply)`
               
@@ -27,6 +27,7 @@ Args: `target_ply` the player to test
 
 Returns: time in os code form
 
+---------------------------------------------------------------------------------------------------------
 
 Code: `LMMESTOREBanUser(calling_ply, target_ply)`
 
@@ -36,7 +37,7 @@ Args: `calling_ply` the player thats banning `target_ply` player to ban
 
 Returns: Bans a player for the set time (in config)
 
-
+---------------------------------------------------------------------------------------------------------
 
 Code: `LMMESTOREUnBanUser(target_ply)`
 
@@ -46,6 +47,7 @@ Args: `target_ply` the player to unban
 
 Returns: Unbans a player
 
+---------------------------------------------------------------------------------------------------------
 
 Code: `LMMESTOREUnSubuser(target_ply)`
 
@@ -55,6 +57,7 @@ Args: `target_ply` the player to unsub
 
 Returns: Unsubs a player
 
+---------------------------------------------------------------------------------------------------------
 
 Code:`LMMESTORESubscribeToStore(target_ply)`
 
@@ -64,3 +67,4 @@ Args: `target_ply` the player to sub
 
 Returns: subs a player
 
+---------------------------------------------------------------------------------------------------------
