@@ -6,8 +6,7 @@ Args: `target_ply` the player to test
 
 Returns: true or false (true = player has subscription | false = player has no subscription)
 
-
-
+---------------------------------------------------------------------------------------------------------
 
 Code: `LMMESTOREUserBanned(target_ply)`  
             
