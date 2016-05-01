@@ -67,3 +67,11 @@ Args: `target_ply` the player to sub
 Returns: subs a player
 
 ---------------------------------------------------------------------------------------------------------
+
+Code: `LMMESTORECreateBotSale(botsalenum)`
+
+Purpose: Create a bot sale from the config
+
+Args: 'botsalenum' the index number from the config (USE 0 FOR RANDOM)
+
+Returns: Makes a bot sale
