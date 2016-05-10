@@ -77,3 +77,23 @@ Args: 'botsalenum' the index number from the config (USE 0 FOR RANDOM)
 Returns: Makes a bot sale
 
 ---------------------------------------------------------------------------------------------------------
+
+Code: `LMMESTOREGetEscapedString(string)`
+
+Purpose: Get the escaped string
+
+Args: `string` the string to escape
+
+Returns: Escaped string
+
+---------------------------------------------------------------------------------------------------------
+
+Code: 'LMMESTOREdb'
+
+Purpose: Call the connected database
+
+Args 'nil' nil
+
+Returns: Connected database to run qureys with or run tmysql thing
+
+---------------------------------------------------------------------------------------------------------
